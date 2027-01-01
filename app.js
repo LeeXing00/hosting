@@ -111,7 +111,7 @@
   }
 
   document.querySelectorAll("[data-download]").forEach(link => {
-    link.addEventListener("click", () => showToast("Opening the latest GitHub release."));
+    link.addEventListener("click", () => showToast("Download is starting..."));
   });
 
   const showcaseTabs = [...document.querySelectorAll("[data-showcase-tab]")];
