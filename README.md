@@ -1,6 +1,6 @@
 # AngKorClient Web
 
-A responsive, gold-themed download website for AngKorClient. It includes launcher features, a tabbed preview, installation information, and a Windows download button.
+A responsive, gold-themed download website for AngKorClient. It includes launcher features, a tabbed preview with screenshots of the home screen, modpacks, and skin selector, installation information, and a Windows download button.
 
 ## Get the latest Windows installer
 
